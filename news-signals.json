@@ -1,39 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T12:05:54.966165Z",
+  "generatedAt": "2026-11-29T12:09:18.727579Z",
   "sourcePage": "https://digital-me-dashboard.vercel.app/news.html",
-  "selectedCount": 11,
+  "selectedCount": 17,
   "items": [
     {
-      "id": "signal-f7aacf44de85daf4490fa801",
+      "id": "signal-13df771bc32e508b28e5de94",
       "rank": 1,
-      "title": "Import AI 474: Platonic mindspace; TPUs in space; Zhipu starts an outer RSI loop",
-      "source": "Import AI",
-      "category": "Growth",
-      "connectionNote": "Zhipu's outer RSI loop directly parallels Sean's own harness-level RSI plan (#314) and his interest in overnight self-improving systems, offering a concrete external reference point.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-f7aacf44de85daf4"
+      "title": "Quoting Scott Aaronson",
+      "source": "Simon Willison's Weblog",
+      "category": "Thinking",
+      "connectionNote": "Mathematical truth continent",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-13df771bc32e508b"
+    },
+    {
+      "id": "signal-3b78d8a839f6381c5bee3f2e",
+      "rank": 2,
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "source": "Latent Space",
+      "category": "World",
+      "connectionNote": "coding data market drama",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3b78d8a839f6381c"
     },
     {
       "id": "signal-6bf8784c1373574b35210ba9",
-      "rank": 2,
+      "rank": 3,
       "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
       "source": "Latent Space",
-      "category": "Thinking",
-      "connectionNote": "math proofs outpacing review",
+      "category": "Growth",
+      "connectionNote": "math proofs AI flood",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-6bf8784c1373574b"
     },
     {
       "id": "signal-41bca8c8322223d1bbc6b16e",
-      "rank": 3,
+      "rank": 4,
       "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
       "source": "Latent Space",
-      "category": "World",
-      "connectionNote": "Gemini 4 DeepMind comeback",
+      "category": "Thinking",
+      "connectionNote": "Gemini 4 frontier lab return",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-41bca8c8322223d1"
     },
     {
       "id": "signal-9e2fc5deb45aa86332874c24",
-      "rank": 4,
+      "rank": 5,
       "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
       "source": "Latent Space",
       "category": "Thinking",
@@ -42,16 +51,16 @@
     },
     {
       "id": "signal-b0224c4abd188dc5f38b4101",
-      "rank": 5,
+      "rank": 6,
       "title": "[AINews] Riemann Hypothesis proved...twice independently",
       "source": "Latent Space",
       "category": "World",
-      "connectionNote": "Riemann hypothesis twin proofs",
+      "connectionNote": "Riemann Hypothesis double proof",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-b0224c4abd188dc5"
     },
     {
       "id": "signal-ff1444ae888acf21e95c6377",
-      "rank": 6,
+      "rank": 7,
       "title": "[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T",
       "source": "Latent Space",
       "category": "World",
@@ -59,49 +68,94 @@
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-ff1444ae888acf21"
     },
     {
+      "id": "signal-a4d0a4cc018584e6a1640159",
+      "rank": 8,
+      "title": "Open-source AI without Jensen",
+      "source": "Interconnects AI",
+      "category": "World",
+      "connectionNote": "Nvidia open AI strategy",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-a4d0a4cc018584e6"
+    },
+    {
+      "id": "signal-6ed57b89baa612962b9f98b5",
+      "rank": 9,
+      "title": "Podcast: Kimi K3.1 Pro, the new cyber reality, and Muse musings",
+      "source": "Interconnects AI",
+      "category": "World",
+      "connectionNote": "Kimi K3.1 Pro cyber podcast",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-6ed57b89baa61296"
+    },
+    {
       "id": "signal-0c48c7f2a7437064ed12f0ba",
-      "rank": 7,
+      "rank": 10,
       "title": "Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China",
       "source": "Interconnects AI",
       "category": "World",
-      "connectionNote": "Geopolitics of open-weight AI fall",
+      "connectionNote": "open artifacts regulation geopolitics",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-0c48c7f2a7437064"
     },
     {
+      "id": "signal-73790777822debee2418e710",
+      "rank": 11,
+      "title": "Meta shakes up the frontiers, open and closed",
+      "source": "Interconnects AI",
+      "category": "World",
+      "connectionNote": "Meta frontier open models",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-73790777822debee"
+    },
+    {
       "id": "signal-3cebd79bf79035703e567bb0",
-      "rank": 8,
+      "rank": 12,
       "title": "The 2026-07-28 MCP Specification Release Candidate",
       "source": "Model Context Protocol Blog",
-      "category": "Work",
-      "connectionNote": "MCP's stateless core and server-rendered UIs directly touch Sean's vendor-independence principle and his interest in agent dashboards as interfaces.",
+      "category": "Thinking",
+      "connectionNote": "Sean is deep in agent architecture, and the stateless MCP core directly maps to his own questions about vendor independence and portable session contracts for Digital Me.",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3cebd79bf7903570"
     },
     {
-      "id": "signal-95bb18d0519a077728b2c7f0",
-      "rank": 9,
-      "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-      "source": "量子位",
+      "id": "signal-de714b7854383e5af52e3e01",
+      "rank": 13,
+      "title": "「黑五」值得买：不容错过的数码硬件优惠",
+      "source": "少数派",
       "category": "World",
-      "connectionNote": "DeepSeek收费传闻",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-95bb18d0519a0777"
+      "connectionNote": "黑五硬件优惠",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-de714b7854383e5a"
     },
     {
-      "id": "signal-474dabc4c82e8d0ceebc7630",
-      "rank": 10,
-      "title": "[访谈] AI编码也能生存的开发者……AWS传达的生存战略是 - ZDNet korea",
-      "source": "zdnet.co.kr",
-      "category": "Thinking",
-      "connectionNote": "The AWS autonomy-permission tension is the exact problem Sean is trying to solve with his human-in-the-loop vs. debug-loop distinction and calibrated agent autonomy.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-474dabc4c82e8d0c"
+      "id": "signal-2fc006bc5435996f16ac0e37",
+      "rank": 14,
+      "title": "派早报：1Password 确认内部系统遭入侵等",
+      "source": "少数派",
+      "category": "World",
+      "connectionNote": "1Password入侵等科技新闻",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-2fc006bc5435996f"
     },
     {
-      "id": "signal-9804f08d93973888bf059209",
-      "rank": 11,
-      "title": "AI rivals team up on open agentic protocols to prevent online commerce chaos",
-      "source": "coindesk.com",
-      "category": "World",
-      "connectionNote": "Open agentic protocols directly serve Sean's architectural interest in agent-to-agent communication and reduce vendor lock-in, aligning with his multi-agent and vendor-independence goals.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-9804f08d93973888"
+      "id": "signal-2cde73b2bc69c339826c7f2c",
+      "rank": 15,
+      "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
+      "source": "少数派",
+      "category": "Urgent",
+      "connectionNote": "蔚来创新科技日等",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-2cde73b2bc69c339"
+    },
+    {
+      "id": "signal-299170edbdb7b5508700d714",
+      "rank": 16,
+      "title": "Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报",
+      "source": "X：卡兹克 (@Khazix0918)",
+      "category": "Work",
+      "connectionNote": "This directly addresses a known pain in Sean's agent runs and aligns with his desire to act as director rather than operator by adding lightweight progress-reporting behavior.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-299170edbdb7b550"
+    },
+    {
+      "id": "signal-bbac10e948bf6438a88ee3df",
+      "rank": 17,
+      "title": "Personal Agent Protocol Poppy 1.0 Ships as Shopify and Meta Muse Switch It On — Summary & Key Points | TeckDeck.io",
+      "source": "teckdeck.io",
+      "category": "Urgent",
+      "connectionNote": "Poppy 1.0 personal agent protocol",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-bbac10e948bf6438"
     }
   ]
 }
