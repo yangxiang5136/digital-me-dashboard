@@ -1,161 +1,179 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T12:09:18.727579Z",
+  "generatedAt": "2026-11-30T12:10:08.793562Z",
   "sourcePage": "https://digital-me-dashboard.vercel.app/news.html",
-  "selectedCount": 17,
+  "selectedCount": 19,
   "items": [
     {
-      "id": "signal-13df771bc32e508b28e5de94",
+      "id": "signal-7e1ca2067eed762d7cb6c45f",
       "rank": 1,
-      "title": "Quoting Scott Aaronson",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
       "source": "Simon Willison's Weblog",
       "category": "Thinking",
-      "connectionNote": "Mathematical truth continent",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-13df771bc32e508b"
+      "connectionNote": "Sean is actively building Digital Me around memory and agent architecture, and the insight that code-driven illustrations beat dedicated image models updates his mental model of what frontier LLMs can do—relevant to his growth direction of thinking deeper before building.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-7e1ca2067eed762d"
     },
     {
-      "id": "signal-3b78d8a839f6381c5bee3f2e",
+      "id": "signal-0efd722fedeea3623d124ffa",
       "rank": 2,
-      "title": "[AINews] Inside the exploding Coding Data Market",
-      "source": "Latent Space",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "source": "Simon Willison's Weblog",
       "category": "World",
-      "connectionNote": "coding data market drama",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3b78d8a839f6381c"
-    },
-    {
-      "id": "signal-6bf8784c1373574b35210ba9",
-      "rank": 3,
-      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
-      "source": "Latent Space",
-      "category": "Growth",
-      "connectionNote": "math proofs AI flood",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-6bf8784c1373574b"
-    },
-    {
-      "id": "signal-41bca8c8322223d1bbc6b16e",
-      "rank": 4,
-      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
-      "source": "Latent Space",
-      "category": "Thinking",
-      "connectionNote": "Gemini 4 frontier lab return",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-41bca8c8322223d1"
-    },
-    {
-      "id": "signal-9e2fc5deb45aa86332874c24",
-      "rank": 5,
-      "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
-      "source": "Latent Space",
-      "category": "Thinking",
-      "connectionNote": "Jensen OpenAI pretraining curve",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-9e2fc5deb45aa863"
-    },
-    {
-      "id": "signal-b0224c4abd188dc5f38b4101",
-      "rank": 6,
-      "title": "[AINews] Riemann Hypothesis proved...twice independently",
-      "source": "Latent Space",
-      "category": "World",
-      "connectionNote": "Riemann Hypothesis double proof",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-b0224c4abd188dc5"
+      "connectionNote": "Sean recorded a strong belief that understanding and judgment remain human responsibilities, so a conversation framing coding as 'solved' and asking what happens next directly probes the role he wants for himself as a director rather than an operator.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-0efd722fedeea362"
     },
     {
       "id": "signal-ff1444ae888acf21e95c6377",
-      "rank": 7,
+      "rank": 3,
       "title": "[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T",
       "source": "Latent Space",
       "category": "World",
-      "connectionNote": "Anthropic record IPO",
+      "connectionNote": "Anthropic record IPO valuation",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-ff1444ae888acf21"
     },
     {
-      "id": "signal-a4d0a4cc018584e6a1640159",
-      "rank": 8,
-      "title": "Open-source AI without Jensen",
+      "id": "signal-f72f109db016ce547f5a086d",
+      "rank": 4,
+      "title": "Was I wrong about open models & cyber risks?",
       "source": "Interconnects AI",
-      "category": "World",
-      "connectionNote": "Nvidia open AI strategy",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-a4d0a4cc018584e6"
-    },
-    {
-      "id": "signal-6ed57b89baa612962b9f98b5",
-      "rank": 9,
-      "title": "Podcast: Kimi K3.1 Pro, the new cyber reality, and Muse musings",
-      "source": "Interconnects AI",
-      "category": "World",
-      "connectionNote": "Kimi K3.1 Pro cyber podcast",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-6ed57b89baa61296"
+      "category": "Thinking",
+      "connectionNote": "open models cyber risks re-evaluation",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-f72f109db016ce54"
     },
     {
       "id": "signal-0c48c7f2a7437064ed12f0ba",
-      "rank": 10,
+      "rank": 5,
       "title": "Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China",
       "source": "Interconnects AI",
-      "category": "World",
-      "connectionNote": "open artifacts regulation geopolitics",
+      "category": "Urgent",
+      "connectionNote": "open artifacts geopolitics regulation",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-0c48c7f2a7437064"
     },
     {
-      "id": "signal-73790777822debee2418e710",
-      "rank": 11,
-      "title": "Meta shakes up the frontiers, open and closed",
-      "source": "Interconnects AI",
-      "category": "World",
-      "connectionNote": "Meta frontier open models",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-73790777822debee"
+      "id": "signal-749dcadd3968870013214360",
+      "rank": 6,
+      "title": "A More Predictable Release Cycle for MCP",
+      "source": "Model Context Protocol Blog",
+      "category": "Work",
+      "connectionNote": "A predictable release cycle for a foundational protocol mirrors Sean's own push to move from operator to director—relying on stable external infrastructure rather than babysitting breaking changes.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-749dcadd39688700"
+    },
+    {
+      "id": "signal-e477ec8158ad1257e94acfd6",
+      "rank": 7,
+      "title": "The New MCP Roadmap",
+      "source": "Model Context Protocol Blog",
+      "category": "Thinking",
+      "connectionNote": "Sean is moving Digital Me toward a self-maintaining system, and a fresh MCP roadmap signals where protocol work will shape the agent tooling he is betting on for that evolution.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-e477ec8158ad1257"
+    },
+    {
+      "id": "signal-79368283654df751f5bc4fa0",
+      "rank": 8,
+      "title": "The 2026-07-28 Specification",
+      "source": "Model Context Protocol Blog",
+      "category": "Work",
+      "connectionNote": "The formal spec for statelessness and task-driven interactions provides a concrete reference for the architecture Sean is actively designing for the Digital Me system.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-79368283654df751"
+    },
+    {
+      "id": "signal-4e108bb4c3a489b35ddc781e",
+      "rank": 9,
+      "title": "Beta SDKs for the 2026-07-28 MCP Spec Release Candidate Are Here",
+      "source": "Model Context Protocol Blog",
+      "category": "Thinking",
+      "connectionNote": "The shift to stateless MCP directly affects Sean's core architectural commitment to portable, vendor-independent agent contracts.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-4e108bb4c3a489b3"
+    },
+    {
+      "id": "signal-d2b34e97464c2fb5acfb5510",
+      "rank": 10,
+      "title": "Enterprise-Managed Authorization: Zero-touch OAuth for MCP",
+      "source": "Model Context Protocol Blog",
+      "category": "Work",
+      "connectionNote": "Zero-touch OAuth for MCP validates the privacy and consent boundaries Sean has been designing into his own agent system, showing how the wider ecosystem is converging on similar principles.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-d2b34e97464c2fb5"
     },
     {
       "id": "signal-3cebd79bf79035703e567bb0",
-      "rank": 12,
+      "rank": 11,
       "title": "The 2026-07-28 MCP Specification Release Candidate",
       "source": "Model Context Protocol Blog",
       "category": "Thinking",
-      "connectionNote": "Sean is deep in agent architecture, and the stateless MCP core directly maps to his own questions about vendor independence and portable session contracts for Digital Me.",
+      "connectionNote": "Sean is designing Digital Me with a skills folder, multi-agent architecture, and migration concerns, so a major MCP spec revision that emphasizes stateless cores, MCP Apps with server-rendered UI, and long-running work directly affects his infrastructure choices.",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3cebd79bf7903570"
     },
     {
-      "id": "signal-de714b7854383e5af52e3e01",
+      "id": "signal-920707eba309fd3316721def",
+      "rank": 12,
+      "title": "马斯克围观“Claude攻破RSA”，反转了",
+      "source": "量子位",
+      "category": "World",
+      "connectionNote": "Claude RSA claim reversal",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-920707eba309fd33"
+    },
+    {
+      "id": "signal-3351d8c281480c8e292bffa9",
       "rank": 13,
-      "title": "「黑五」值得买：不容错过的数码硬件优惠",
+      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
       "source": "少数派",
       "category": "World",
+      "connectionNote": "科技早报简讯",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3351d8c281480c8e"
+    },
+    {
+      "id": "signal-de714b7854383e5af52e3e01",
+      "rank": 14,
+      "title": "「黑五」值得买：不容错过的数码硬件优惠",
+      "source": "少数派",
+      "category": "Urgent",
       "connectionNote": "黑五硬件优惠",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-de714b7854383e5a"
     },
     {
-      "id": "signal-2fc006bc5435996f16ac0e37",
-      "rank": 14,
-      "title": "派早报：1Password 确认内部系统遭入侵等",
-      "source": "少数派",
-      "category": "World",
-      "connectionNote": "1Password入侵等科技新闻",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-2fc006bc5435996f"
-    },
-    {
-      "id": "signal-2cde73b2bc69c339826c7f2c",
+      "id": "signal-0405c668c2c116aa4de00286",
       "rank": 15,
-      "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
+      "title": "「黑五」值得买：不容错过的 App 和服务优惠",
       "source": "少数派",
       "category": "Urgent",
-      "connectionNote": "蔚来创新科技日等",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-2cde73b2bc69c339"
+      "connectionNote": "黑五 App 优惠",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-0405c668c2c116aa"
     },
     {
-      "id": "signal-299170edbdb7b5508700d714",
+      "id": "signal-1f4c815ba0a8dd8d0a36e391",
       "rank": 16,
-      "title": "Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报",
-      "source": "X：卡兹克 (@Khazix0918)",
-      "category": "Work",
-      "connectionNote": "This directly addresses a known pain in Sean's agent runs and aligns with his desire to act as director rather than operator by adding lightweight progress-reporting behavior.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-299170edbdb7b550"
+      "title": "Kimi 给科学家提供最高 2 万美元 API 额度",
+      "source": "OSCHINA 社区最新新闻",
+      "category": "Urgent",
+      "connectionNote": "Kimi 科学 API 额度",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-1f4c815ba0a8dd8d"
     },
     {
-      "id": "signal-bbac10e948bf6438a88ee3df",
+      "id": "signal-83f5ef03e39762a6e82476d9",
       "rank": 17,
-      "title": "Personal Agent Protocol Poppy 1.0 Ships as Shopify and Meta Muse Switch It On — Summary & Key Points | TeckDeck.io",
-      "source": "teckdeck.io",
+      "title": "被中国网友扒出“偷数据”，7.7 万星开源AI编程神器创始人当场破防：今晚就闭源！",
+      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
+      "category": "World",
+      "connectionNote": "开源AI编程 数据争议",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-83f5ef03e39762a6"
+    },
+    {
+      "id": "signal-aa2795722e57fb0a32713682",
+      "rank": 18,
+      "title": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
       "category": "Urgent",
-      "connectionNote": "Poppy 1.0 personal agent protocol",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-bbac10e948bf6438"
+      "connectionNote": "OpenSSH 漏洞 实际利用",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-aa2795722e57fb0a"
+    },
+    {
+      "id": "signal-fd49f5bedf4746a2fdaf315c",
+      "rank": 19,
+      "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
+      "source": "公众号：MiniMax（稀宇科技）",
+      "category": "Thinking",
+      "connectionNote": "Sean has a stored finance/tech bookmark about digital assets in Chinese (#172) and is exploring agent autonomy, so this Chinese-language report on multi-agent autonomous reverse engineering connects language-separated threads and pressures his view on how much agency agents should have.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-fd49f5bedf4746a2"
     }
   ]
 }
