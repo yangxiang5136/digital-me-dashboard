@@ -1,179 +1,98 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T12:09:46.694839Z",
+  "generatedAt": "2026-12-03T12:08:27.560952Z",
   "sourcePage": "https://digital-me-dashboard.vercel.app/news.html",
-  "selectedCount": 19,
+  "selectedCount": 10,
   "items": [
     {
-      "id": "signal-0424f7f54a0497ccb7053993",
+      "id": "signal-94ee310ac46e8c167bdede5e",
       "rank": 1,
-      "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "category": "Growth",
-      "connectionNote": "AI solves 3D Hadwiger conjecture",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-0424f7f54a0497cc"
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "source": "Latent Space",
+      "category": "Thinking",
+      "connectionNote": "brain connectome is not RAM",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-94ee310ac46e8c16"
     },
     {
-      "id": "signal-09bb3e621fdad2880957f370",
+      "id": "signal-ff787d3a0d6b3002da6f9ea8",
       "rank": 2,
-      "title": "Warren Buffett has died",
-      "source": "Hacker News: Newest",
+      "title": "Quoting Matthew Prince",
+      "source": "Simon Willison's Weblog",
       "category": "World",
-      "connectionNote": "Warren Buffett death announcement",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-09bb3e621fdad288"
+      "connectionNote": "Post-quantum encryption urgency",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-ff787d3a0d6b3002"
     },
     {
-      "id": "signal-0c48c7f2a7437064ed12f0ba",
+      "id": "signal-133a5f649b4c1f491f315b98",
       "rank": 3,
-      "title": "Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China",
-      "source": "Interconnects AI",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "source": "Latent Space",
       "category": "Urgent",
-      "connectionNote": "open artifacts geopolitics",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-0c48c7f2a7437064"
+      "connectionNote": "Amazon open weights leader",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-133a5f649b4c1f49"
     },
     {
-      "id": "signal-29d0b4eab17ed5575c127c14",
+      "id": "signal-d3f3cf88c7e925b83d32f104",
       "rank": 4,
-      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-      "source": "Import AI",
-      "category": "Thinking",
-      "connectionNote": "AI systems that sub-contract to improve themselves are precisely the compound self-bootstrapping loop Sean has been theorizing (#142, #143).",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-29d0b4eab17ed557"
+      "title": "OpenAI 和 SpaceX 达成协议，Grok Build 可接入 GPT 模型",
+      "source": "OSCHINA 社区最新新闻",
+      "category": "Urgent",
+      "connectionNote": "OpenAI SpaceX model agreement",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-d3f3cf88c7e925b8"
     },
     {
-      "id": "signal-01b1bb6b0cd5f2a0490dc9bd",
+      "id": "signal-c9035c646b374f9a4e27e8dd",
       "rank": 5,
-      "title": "Import AI 477: In which I tell the IMF the Singularity has begun",
-      "source": "Import AI",
+      "title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
       "category": "World",
-      "connectionNote": "The IMF speech declaring 'the Singularity has begun' directly challenges Sean's local-first, tool-independent, human-in-control philosophy (#295, #296).",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-01b1bb6b0cd5f2a0"
+      "connectionNote": "AI rate limits controversy",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-c9035c646b374f9a"
     },
     {
-      "id": "signal-749dcadd3968870013214360",
+      "id": "signal-538390ab51ce428ae11f67cc",
       "rank": 6,
-      "title": "A More Predictable Release Cycle for MCP",
-      "source": "Model Context Protocol Blog",
-      "category": "Work",
-      "connectionNote": "A predictable release cycle for MCP validates Sean's emphasis on structured skills and registries, showing that even core infrastructure is converging on his design instincts.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-749dcadd39688700"
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
+      "category": "World",
+      "connectionNote": "The conference's focus on 'Agent落地生产' (agent production deployment) maps to Sean's own transition from prototypes to systems that maintain themselves and are used by others.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-538390ab51ce428a"
     },
     {
-      "id": "signal-3cebd79bf79035703e567bb0",
+      "id": "signal-b30765e4a5520db196c24e8d",
       "rank": 7,
-      "title": "The 2026-07-28 MCP Specification Release Candidate",
-      "source": "Model Context Protocol Blog",
+      "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+      "source": "X：Perplexity (@perplexity_ai)",
       "category": "Thinking",
-      "connectionNote": "Largest MCP protocol revision",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3cebd79bf7903570"
+      "connectionNote": "Autonomous AI attackers stealing cloud credentials is a concrete threat to the device-level permissions and multi-agent systems Sean recently designed.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-b30765e4a5520db1"
     },
     {
-      "id": "signal-fd616ef84e58ff5a8eb7d665",
+      "id": "signal-7c05966a894ec5f34620bf9e",
       "rank": 8,
-      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-      "source": "量子位",
+      "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+      "source": "X：Google AI (@GoogleAI)",
       "category": "Urgent",
-      "connectionNote": "AI conference countdown",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-fd616ef84e58ff5a"
+      "connectionNote": "Google launches Gemini 4 Live",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-7c05966a894ec5f3"
     },
     {
-      "id": "signal-e76f5525119de24fb6c9cec3",
+      "id": "signal-48fa5de89470af94a559d1c5",
       "rank": 9,
-      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-      "source": "量子位",
+      "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
+      "source": "Mistral AI：News（网页）",
       "category": "Work",
-      "connectionNote": "Step 5 flagship model",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-e76f5525119de24f"
+      "connectionNote": "GLM-5.4 day-zero availability with 1M context on Mistral Cloud eases a concrete vendor-independence concern in Sean's multi-model routing plan.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-48fa5de89470af94"
     },
     {
-      "id": "signal-77097fa65ac224ab21cee10d",
+      "id": "signal-c95808f170113a31af1c2085",
       "rank": 10,
-      "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
-      "source": "TechCrunch：AI（RSS）",
+      "title": "OpenAI 200 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑",
+      "source": "The Decoder：AI News（RSS）",
       "category": "World",
-      "connectionNote": "Character.AI bankrupt data auction",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-77097fa65ac224ab"
-    },
-    {
-      "id": "signal-7a92d34d08b4f612fdaba673",
-      "rank": 11,
-      "title": "字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法",
-      "source": "公众号：数字生命卡兹克",
-      "category": "World",
-      "connectionNote": "ByteDance omni audio model",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-7a92d34d08b4f612"
-    },
-    {
-      "id": "signal-fad8104874e0b8cd3d5e525c",
-      "rank": 12,
-      "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
-      "source": "X：阶跃星辰 StepFun (@StepFun_ai)",
-      "category": "Urgent",
-      "connectionNote": "StepFun 600B sparse MoE",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-fad8104874e0b8cd"
-    },
-    {
-      "id": "signal-ec5ad21d937d331b31ef1928",
-      "rank": 13,
-      "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
-      "source": "IT之家·人工智能",
-      "category": "Urgent",
-      "connectionNote": "AI safety policy momentum",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-ec5ad21d937d331b"
-    },
-    {
-      "id": "signal-3a91c58735ac60409838402b",
-      "rank": 14,
-      "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
-      "source": "LMSYS Blog",
-      "category": "Urgent",
-      "connectionNote": "Open-weight MoE for agents",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3a91c58735ac6040"
-    },
-    {
-      "id": "signal-a1a4aa34ea86e8ce9934fd1e",
-      "rank": 15,
-      "title": "Agentic AI Architect IRC308717 | GlobalLogic",
-      "source": "globallogic.com",
-      "category": "Urgent",
-      "connectionNote": "Agentic AI architect job",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-a1a4aa34ea86e8ce"
-    },
-    {
-      "id": "signal-95fc73bf972d0e864942ca14",
-      "rank": 16,
-      "title": "AI年写30万行代码，几分钟搞定应用：超越极限的开发者 - 韩联社",
-      "source": "yna.co.kr",
-      "category": "Thinking",
-      "connectionNote": "AI agent autonomous coding workflow",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-95fc73bf972d0e86"
-    },
-    {
-      "id": "signal-1656aa64c7fe36db28a3cc7b",
-      "rank": 17,
-      "title": "一名开发者运营“软件工厂”：AWS描绘的AI开发时代 - ZDNet Korea",
-      "source": "zdnet.co.kr",
-      "category": "Thinking",
-      "connectionNote": "AWS's software-factory vision of agents improving from failures echoes Sean's self-improving skill loop and forces a comparison with his vendor-independence principle.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-1656aa64c7fe36db"
-    },
-    {
-      "id": "signal-3eca7457f5ebe22374bfdaaa",
-      "rank": 18,
-      "title": "外汇午盘：日元下跌至160区间后半，受美国利率上升和股市走高影响",
-      "source": "nikkei.com",
-      "category": "Urgent",
-      "connectionNote": "Yen FX midday move",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3eca7457f5ebe223"
-    },
-    {
-      "id": "signal-0ac16ae286f8710858e5d170",
-      "rank": 19,
-      "title": "CEO在美国众议院作证，否认向被怀疑从事间谍活动的女性提供信息",
-      "source": "mainichi.jp",
-      "category": "Urgent",
-      "connectionNote": "CEO denies spying allegation",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-0ac16ae286f87108"
+      "connectionNote": "OpenAI funding cut losses",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-c95808f170113a31"
     }
   ]
 }
