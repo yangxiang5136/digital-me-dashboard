@@ -1,98 +1,161 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T12:08:27.560952Z",
+  "generatedAt": "2026-12-04T12:07:04.889907Z",
   "sourcePage": "https://digital-me-dashboard.vercel.app/news.html",
-  "selectedCount": 10,
+  "selectedCount": 17,
   "items": [
     {
-      "id": "signal-94ee310ac46e8c167bdede5e",
+      "id": "signal-d089fa476845567328a070f0",
       "rank": 1,
-      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "source": "Latent Space",
+      "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+      "source": "cs.AI updates on arXiv.org",
+      "category": "Growth",
+      "connectionNote": "tropical algebra neural scheduling",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-d089fa4768455673"
+    },
+    {
+      "id": "signal-9400bc976c7d875fe1765e55",
+      "rank": 2,
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "source": "Hacker News: Newest",
+      "category": "Growth",
+      "connectionNote": "crypto key discovery story",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-9400bc976c7d875f"
+    },
+    {
+      "id": "signal-faaf987eb8638fb36d0f527b",
+      "rank": 3,
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "source": "Hacker News: Newest",
+      "category": "World",
+      "connectionNote": "Relates to Sean's absorbed theses on AI bubble economics (#190, #213) and open-weight model observations (#9), informing his strategic views on AI market dynamics.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-faaf987eb8638fb3"
+    },
+    {
+      "id": "signal-35a773d1dff4ef93ece7f354",
+      "rank": 4,
+      "title": "Qwen4-35B-A3B",
+      "source": "Hacker News: Newest",
       "category": "Thinking",
-      "connectionNote": "brain connectome is not RAM",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-94ee310ac46e8c16"
+      "connectionNote": "This is a model release with no direct connection to Sean's current memory-agent work, but it is relevant to his vendor-independence principle if he considers adding a cheap, high-throughput scorer for his bulk news pipeline.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-35a773d1dff4ef93"
+    },
+    {
+      "id": "signal-3b52766717467e6bf12fc880",
+      "rank": 5,
+      "title": "Personal Finance in Claude",
+      "source": "Hacker News: Newest",
+      "category": "Work",
+      "connectionNote": "Claude's native personal finance feature is an example of a mainstream product absorbing a use case Sean's Digital Me might have served, showing how big labs are expanding into personalized agent territory faster than individual builders can.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3b52766717467e6b"
     },
     {
       "id": "signal-ff787d3a0d6b3002da6f9ea8",
-      "rank": 2,
+      "rank": 6,
       "title": "Quoting Matthew Prince",
       "source": "Simon Willison's Weblog",
       "category": "World",
-      "connectionNote": "Post-quantum encryption urgency",
+      "connectionNote": "post-quantum encryption urgency warning",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-ff787d3a0d6b3002"
     },
     {
-      "id": "signal-133a5f649b4c1f491f315b98",
-      "rank": 3,
-      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-      "source": "Latent Space",
-      "category": "Urgent",
-      "connectionNote": "Amazon open weights leader",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-133a5f649b4c1f49"
-    },
-    {
-      "id": "signal-d3f3cf88c7e925b83d32f104",
-      "rank": 4,
-      "title": "OpenAI 和 SpaceX 达成协议，Grok Build 可接入 GPT 模型",
-      "source": "OSCHINA 社区最新新闻",
-      "category": "Urgent",
-      "connectionNote": "OpenAI SpaceX model agreement",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-d3f3cf88c7e925b8"
-    },
-    {
-      "id": "signal-c9035c646b374f9a4e27e8dd",
-      "rank": 5,
-      "title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
-      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
-      "category": "World",
-      "connectionNote": "AI rate limits controversy",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-c9035c646b374f9a"
-    },
-    {
-      "id": "signal-538390ab51ce428ae11f67cc",
-      "rank": 6,
-      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
-      "category": "World",
-      "connectionNote": "The conference's focus on 'Agent落地生产' (agent production deployment) maps to Sean's own transition from prototypes to systems that maintain themselves and are used by others.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-538390ab51ce428a"
-    },
-    {
-      "id": "signal-b30765e4a5520db196c24e8d",
+      "id": "signal-6ed57b89baa612962b9f98b5",
       "rank": 7,
-      "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
-      "source": "X：Perplexity (@perplexity_ai)",
-      "category": "Thinking",
-      "connectionNote": "Autonomous AI attackers stealing cloud credentials is a concrete threat to the device-level permissions and multi-agent systems Sean recently designed.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-b30765e4a5520db1"
-    },
-    {
-      "id": "signal-7c05966a894ec5f34620bf9e",
-      "rank": 8,
-      "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
-      "source": "X：Google AI (@GoogleAI)",
-      "category": "Urgent",
-      "connectionNote": "Google launches Gemini 4 Live",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-7c05966a894ec5f3"
-    },
-    {
-      "id": "signal-48fa5de89470af94a559d1c5",
-      "rank": 9,
-      "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
-      "source": "Mistral AI：News（网页）",
-      "category": "Work",
-      "connectionNote": "GLM-5.4 day-zero availability with 1M context on Mistral Cloud eases a concrete vendor-independence concern in Sean's multi-model routing plan.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-48fa5de89470af94"
-    },
-    {
-      "id": "signal-c95808f170113a31af1c2085",
-      "rank": 10,
-      "title": "OpenAI 200 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑",
-      "source": "The Decoder：AI News（RSS）",
+      "title": "Podcast: Kimi K3.1 Pro, the new cyber reality, and Muse musings",
+      "source": "Interconnects AI",
       "category": "World",
-      "connectionNote": "OpenAI funding cut losses",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-c95808f170113a31"
+      "connectionNote": "weekly AI podcast: Kimi and cyber",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-6ed57b89baa61296"
+    },
+    {
+      "id": "signal-90a79e4929683f45803ba73e",
+      "rank": 8,
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "source": "Hugging Face - Blog",
+      "category": "Urgent",
+      "connectionNote": "Qwen 4 on-device intelligence",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-90a79e4929683f45"
+    },
+    {
+      "id": "signal-4c62a17cd57ab25afcfb57c1",
+      "rank": 9,
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "source": "Hugging Face - Blog",
+      "category": "World",
+      "connectionNote": "Open source state fall 2026",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-4c62a17cd57ab25a"
+    },
+    {
+      "id": "signal-48a72a04508dea926bc49891",
+      "rank": 10,
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "source": "量子位",
+      "category": "World",
+      "connectionNote": "Altman Musk reconcile Grok GPT-6",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-48a72a04508dea92"
+    },
+    {
+      "id": "signal-1e56eddc509ec0728a4a6e81",
+      "rank": 11,
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "source": "量子位",
+      "category": "Work",
+      "connectionNote": "A Chinese production-engineering map for enterprise agents connects directly to Sean's Fangzhou AI/Harness integration roadmap and his goal of porting Digital Me into a real company architecture rather than a personal prototype.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-1e56eddc509ec072"
+    },
+    {
+      "id": "signal-d1c6b03ea4b8f018a0ac4d49",
+      "rank": 12,
+      "title": "Claude Code 被曝其“不再询问”功能会泄露密钥",
+      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
+      "category": "Urgent",
+      "connectionNote": "Claude Code security leak",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-d1c6b03ea4b8f018"
+    },
+    {
+      "id": "signal-40615951a67f5aad0ae5c284",
+      "rank": 13,
+      "title": "MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文",
+      "source": "MiniMax：Blog（网页）",
+      "category": "World",
+      "connectionNote": "MiniMax M4 frontier model",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-40615951a67f5aad"
+    },
+    {
+      "id": "signal-baff29036851db772c282759",
+      "rank": 14,
+      "title": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
+      "source": "X：通义千问 / Qwen (@Alibaba_Qwen)",
+      "category": "Work",
+      "connectionNote": "Qwen4-35B smart small MoE",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-baff29036851db77"
+    },
+    {
+      "id": "signal-947d36448d1aba712d77d43a",
+      "rank": 15,
+      "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+      "source": "TechCrunch：AI（RSS）",
+      "category": "World",
+      "connectionNote": "Huang Senate hearing scrutiny",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-947d36448d1aba71"
+    },
+    {
+      "id": "signal-19885cdffb9d5c76377185ed",
+      "rank": 16,
+      "title": "Dew Launches as an Arc Alternative With AI Agents",
+      "source": "tech.yahoo.com",
+      "category": "World",
+      "connectionNote": "Dew Arc competitor AI agents",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-19885cdffb9d5c76"
+    },
+    {
+      "id": "signal-36c5f1dfa4e503e5137e1c68",
+      "rank": 17,
+      "title": "Introducing AGENTPROTO: what its first IETF meeting discussed | The vCon Foundation",
+      "source": "thevcon.foundation",
+      "category": "Thinking",
+      "connectionNote": "An IETF standardization effort for agent protocols is the external, community-driven counterpart to Sean's own multi-agent architecture work in Digital Me, offering a chance to see which of his bespoke design decisions align with or diverge from emerging industry norms.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-36c5f1dfa4e503e5"
     }
   ]
 }
