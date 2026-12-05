@@ -1,161 +1,143 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T12:07:04.889907Z",
+  "generatedAt": "2026-12-05T12:08:21.438828Z",
   "sourcePage": "https://digital-me-dashboard.vercel.app/news.html",
-  "selectedCount": 17,
+  "selectedCount": 15,
   "items": [
     {
-      "id": "signal-d089fa476845567328a070f0",
+      "id": "signal-0912a690697bcd0ca995da36",
       "rank": 1,
-      "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
-      "source": "cs.AI updates on arXiv.org",
+      "title": "A possible path towards intelligence",
+      "source": "HF Daily Papers",
       "category": "Growth",
-      "connectionNote": "tropical algebra neural scheduling",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-d089fa4768455673"
+      "connectionNote": "Neural architecture for coherent cognition",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-0912a690697bcd0c"
     },
     {
-      "id": "signal-9400bc976c7d875fe1765e55",
+      "id": "signal-5b810f25f87c517d77282741",
       "rank": 2,
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "source": "Hacker News: Newest",
-      "category": "Growth",
-      "connectionNote": "crypto key discovery story",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-9400bc976c7d875f"
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "source": "Latent Space",
+      "category": "Urgent",
+      "connectionNote": "Post-quantum cryptography alert",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-5b810f25f87c517d"
     },
     {
-      "id": "signal-faaf987eb8638fb36d0f527b",
+      "id": "signal-133a5f649b4c1f491f315b98",
       "rank": 3,
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "source": "Hacker News: Newest",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "source": "Latent Space",
       "category": "World",
-      "connectionNote": "Relates to Sean's absorbed theses on AI bubble economics (#190, #213) and open-weight model observations (#9), informing his strategic views on AI market dynamics.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-faaf987eb8638fb3"
+      "connectionNote": "Amazon releasing a 1.1T open-weights model with 1M context directly tests Sean's hypothesis (#116) that smaller companies with better architecture may outperform large model labs.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-133a5f649b4c1f49"
     },
     {
-      "id": "signal-35a773d1dff4ef93ece7f354",
+      "id": "signal-f613bd2d3c6af3884b6d5abd",
       "rank": 4,
-      "title": "Qwen4-35B-A3B",
-      "source": "Hacker News: Newest",
-      "category": "Thinking",
-      "connectionNote": "This is a model release with no direct connection to Sean's current memory-agent work, but it is relevant to his vendor-independence principle if he considers adding a cheap, high-throughput scorer for his bulk news pipeline.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-35a773d1dff4ef93"
+      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "source": "量子位",
+      "category": "Work",
+      "connectionNote": "Open-source CUDA threatens vendor lock-in, reinforcing Sean's hardware and vendor independence principles.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-f613bd2d3c6af388"
     },
     {
-      "id": "signal-3b52766717467e6bf12fc880",
+      "id": "signal-43b089f9823c645a48a39648",
       "rank": 5,
-      "title": "Personal Finance in Claude",
-      "source": "Hacker News: Newest",
-      "category": "Work",
-      "connectionNote": "Claude's native personal finance feature is an example of a mainstream product absorbing a use case Sean's Digital Me might have served, showing how big labs are expanding into personalized agent territory faster than individual builders can.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3b52766717467e6b"
+      "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+      "source": "少数派",
+      "category": "Urgent",
+      "connectionNote": "微信适配液态玻璃与iPhone Duo",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-43b089f9823c645a"
     },
     {
-      "id": "signal-ff787d3a0d6b3002da6f9ea8",
+      "id": "signal-e58d97a3e900eafcd7a938bc",
       "rank": 6,
-      "title": "Quoting Matthew Prince",
-      "source": "Simon Willison's Weblog",
-      "category": "World",
-      "connectionNote": "post-quantum encryption urgency warning",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-ff787d3a0d6b3002"
+      "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+      "source": "少数派",
+      "category": "Urgent",
+      "connectionNote": "PICO MR头显与GPT-6.2发布",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-e58d97a3e900eafc"
     },
     {
-      "id": "signal-6ed57b89baa612962b9f98b5",
+      "id": "signal-e5117a5f37a74dd69f91dba5",
       "rank": 7,
-      "title": "Podcast: Kimi K3.1 Pro, the new cyber reality, and Muse musings",
-      "source": "Interconnects AI",
-      "category": "World",
-      "connectionNote": "weekly AI podcast: Kimi and cyber",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-6ed57b89baa61296"
-    },
-    {
-      "id": "signal-90a79e4929683f45803ba73e",
-      "rank": 8,
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "source": "Hugging Face - Blog",
-      "category": "Urgent",
-      "connectionNote": "Qwen 4 on-device intelligence",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-90a79e4929683f45"
-    },
-    {
-      "id": "signal-4c62a17cd57ab25afcfb57c1",
-      "rank": 9,
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "source": "Hugging Face - Blog",
-      "category": "World",
-      "connectionNote": "Open source state fall 2026",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-4c62a17cd57ab25a"
-    },
-    {
-      "id": "signal-48a72a04508dea926bc49891",
-      "rank": 10,
-      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-      "source": "量子位",
-      "category": "World",
-      "connectionNote": "Altman Musk reconcile Grok GPT-6",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-48a72a04508dea92"
-    },
-    {
-      "id": "signal-1e56eddc509ec0728a4a6e81",
-      "rank": 11,
-      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-      "source": "量子位",
-      "category": "Work",
-      "connectionNote": "A Chinese production-engineering map for enterprise agents connects directly to Sean's Fangzhou AI/Harness integration roadmap and his goal of porting Digital Me into a real company architecture rather than a personal prototype.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-1e56eddc509ec072"
-    },
-    {
-      "id": "signal-d1c6b03ea4b8f018a0ac4d49",
-      "rank": 12,
-      "title": "Claude Code 被曝其“不再询问”功能会泄露密钥",
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
       "source": "InfoQ - 促进软件开发领域知识与创新的传播",
-      "category": "Urgent",
-      "connectionNote": "Claude Code security leak",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-d1c6b03ea4b8f018"
-    },
-    {
-      "id": "signal-40615951a67f5aad0ae5c284",
-      "rank": 13,
-      "title": "MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文",
-      "source": "MiniMax：Blog（网页）",
-      "category": "World",
-      "connectionNote": "MiniMax M4 frontier model",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-40615951a67f5aad"
-    },
-    {
-      "id": "signal-baff29036851db772c282759",
-      "rank": 14,
-      "title": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
-      "source": "X：通义千问 / Qwen (@Alibaba_Qwen)",
-      "category": "Work",
-      "connectionNote": "Qwen4-35B smart small MoE",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-baff29036851db77"
-    },
-    {
-      "id": "signal-947d36448d1aba712d77d43a",
-      "rank": 15,
-      "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
-      "source": "TechCrunch：AI（RSS）",
-      "category": "World",
-      "connectionNote": "Huang Senate hearing scrutiny",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-947d36448d1aba71"
-    },
-    {
-      "id": "signal-19885cdffb9d5c76377185ed",
-      "rank": 16,
-      "title": "Dew Launches as an Arc Alternative With AI Agents",
-      "source": "tech.yahoo.com",
-      "category": "World",
-      "connectionNote": "Dew Arc competitor AI agents",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-19885cdffb9d5c76"
-    },
-    {
-      "id": "signal-36c5f1dfa4e503e5137e1c68",
-      "rank": 17,
-      "title": "Introducing AGENTPROTO: what its first IETF meeting discussed | The vCon Foundation",
-      "source": "thevcon.foundation",
       "category": "Thinking",
-      "connectionNote": "An IETF standardization effort for agent protocols is the external, community-driven counterpart to Sean's own multi-agent architecture work in Digital Me, offering a chance to see which of his bespoke design decisions align with or diverge from emerging industry norms.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-36c5f1dfa4e503e5"
+      "connectionNote": "Rust memory safety AI repair",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-e5117a5f37a74dd6"
+    },
+    {
+      "id": "signal-6a10c038a2817db74a8aeb57",
+      "rank": 8,
+      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
+      "category": "Work",
+      "connectionNote": "JS-orchestrated tool calling in Claude Code challenges Sean's embedded markdown skill-file system.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-6a10c038a2817db7"
+    },
+    {
+      "id": "signal-994276b6b23978ad3e906efa",
+      "rank": 9,
+      "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
+      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
+      "category": "Work",
+      "connectionNote": "Self-evolving swarm experience inheritance speaks directly to Sean's shift from operator to director and evolving agent systems.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-994276b6b23978ad"
+    },
+    {
+      "id": "signal-3dc0f3cb6ec88567e4f7eb4c",
+      "rank": 10,
+      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
+      "category": "Work",
+      "connectionNote": "Google's managed agent security infrastructure directly validates Sean's transition from self-built to platform-directed agent architectures.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3dc0f3cb6ec88567"
+    },
+    {
+      "id": "signal-36f2bacab27015411899ae34",
+      "rank": 11,
+      "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
+      "source": "IT之家·人工智能",
+      "category": "World",
+      "connectionNote": "AI companion app obscenity conviction",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-36f2bacab2701541"
+    },
+    {
+      "id": "signal-51124c8f999e7dc9973ca766",
+      "rank": 12,
+      "title": "O'Reilly Media on Facebook: \"What does software architecture look like in the agent era? Join host Neal Ford and a panel of exper…\"",
+      "source": "facebook.com",
+      "category": "World",
+      "connectionNote": "O'Reilly panel on agent-era architecture",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-51124c8f999e7dc9"
+    },
+    {
+      "id": "signal-eb6702409be2bacf2f343235",
+      "rank": 13,
+      "title": "How autonomous agents are reshaping software engineering",
+      "source": "blog.google",
+      "category": "Thinking",
+      "connectionNote": "Google's autonomous engineering agents confront Sean's human-in-the-loop growth engine philosophy with a fully parallel and scaled alternative.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-eb6702409be2bacf"
+    },
+    {
+      "id": "signal-d02d4c3186939660ad6a670b",
+      "rank": 14,
+      "title": "Big SEO News: A leaked product roadmap reveals Google's plans to transform Search. Google plans to be a \"search engine, chatbot, and personal AI agent rolled into one\" This is more huge news that… | Chris Long | 66 comments",
+      "source": "linkedin.com",
+      "category": "Urgent",
+      "connectionNote": "Google AI search roadmap leak",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-d02d4c3186939660"
+    },
+    {
+      "id": "signal-9979a8a4e87c5e8762f9f65d",
+      "rank": 15,
+      "title": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents - InfoQ",
+      "source": "infoq.com",
+      "category": "Thinking",
+      "connectionNote": "Cloudflare open-sourcing a browser engine for AI agents gives Sean a concrete infrastructure option for his AI news radar and web-scraping agent components (#170, #191).",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-9979a8a4e87c5e87"
     }
   ]
 }
