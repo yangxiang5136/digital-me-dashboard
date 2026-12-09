@@ -1,179 +1,224 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T12:08:38.461841Z",
+  "generatedAt": "2026-12-09T12:07:36.948244Z",
   "sourcePage": "https://digital-me-dashboard.vercel.app/news.html",
-  "selectedCount": 19,
+  "selectedCount": 24,
   "items": [
     {
-      "id": "signal-a87d0ba321b1667330d83062",
+      "id": "signal-cc51ddc502c40e22ea53d62e",
       "rank": 1,
-      "title": "Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy",
-      "source": "Import AI",
+      "title": "Conversations with Robots: Voice, Smart Agents &amp; the Case for Structured Content",
+      "source": "A List Apart: The Full Feed",
       "category": "Growth",
-      "connectionNote": "Swarm scaling & AI science economy",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-a87d0ba321b16673"
+      "connectionNote": "Directly validates Sean's stated preference for voice-first capture and design philosophy of leveraging existing habits, but frames it as an industry shift where structured content is the prerequisite for voice agents to work — exactly the split he is building around.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-cc51ddc502c40e22"
     },
     {
-      "id": "signal-3e26b2caebd33887d0169a02",
+      "id": "signal-7dfae980f66e8c1082dfb0ca",
       "rank": 2,
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "source": "Hacker News: Newest",
-      "category": "Urgent",
-      "connectionNote": "Allstate outage intentional",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3e26b2caebd33887"
-    },
-    {
-      "id": "signal-2390a91c2a125e61f88e95a8",
-      "rank": 3,
-      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "source": "Hacker News: Newest",
-      "category": "World",
-      "connectionNote": "ABC proof claim",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-2390a91c2a125e61"
-    },
-    {
-      "id": "signal-e3db55d059be27f8753de90f",
-      "rank": 4,
-      "title": "Disruption with GitHub Actions",
-      "source": "Hacker News: Newest",
-      "category": "Urgent",
-      "connectionNote": "GitHub Actions disruption",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-e3db55d059be27f8"
-    },
-    {
-      "id": "signal-dba4e95d04bb51ded69134c8",
-      "rank": 5,
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "title": "Quoting Anthropic",
       "source": "Simon Willison's Weblog",
-      "category": "Work",
-      "connectionNote": "Simon Willison's LLM CLI demo is a practical example of tool-independent local method contracts, which matches Sean's direction of vendor-neutral, transferable agent skills.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-dba4e95d04bb51de"
+      "category": "Thinking",
+      "connectionNote": "Anthropic crypto policy quote",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-7dfae980f66e8c10"
     },
     {
       "id": "signal-9ad3c7e6ece941ac4b4abfe6",
-      "rank": 6,
+      "rank": 3,
       "title": "A web app for running live transcription through Cohere Transcribe 2",
       "source": "Simon Willison's Weblog",
-      "category": "Growth",
-      "connectionNote": "Cohere Transcribe 2 web app",
+      "category": "Work",
+      "connectionNote": "Live transcription web app",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-9ad3c7e6ece941ac"
     },
     {
-      "id": "signal-c71bc1db517c507a7d951b31",
+      "id": "signal-e23877def43d1b52d55dab9d",
+      "rank": 4,
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "source": "Import AI",
+      "category": "Growth",
+      "connectionNote": "This issue surfaces real-world semi-autonomous AI research agents, which is the external proof-point for the planner/generator/evaluator workspace Sean just specified (#103) and the Strategist-as-research-partner direction (#65, #71).",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-e23877def43d1b52"
+    },
+    {
+      "id": "signal-d0e925567a1b9f12551572b8",
+      "rank": 5,
+      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "source": "Import AI",
+      "category": "Growth",
+      "connectionNote": "The self-healing datacenter and autonomous EE items extend Sean's recent notebook insight about AI exploring its environment and being the energy/labor dynamic (#315) into concrete infrastructure examples.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-d0e925567a1b9f12"
+    },
+    {
+      "id": "signal-8a480712948b4c7f49b65882",
+      "rank": 6,
+      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+      "source": "Import AI",
+      "category": "Thinking",
+      "connectionNote": "Huawei kernel benchmarks drone detection",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-8a480712948b4c7f"
+    },
+    {
+      "id": "signal-29d0b4eab17ed5575c127c14",
       "rank": 7,
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "source": "Simon Willison's Weblog",
-      "category": "Work",
-      "connectionNote": "Datasette Agent is a concrete example of an AI assistant for structured local data analysis, which is relevant to Sean's local-first and skill-based exploration pattern.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-c71bc1db517c507a"
+      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+      "source": "Import AI",
+      "category": "Growth",
+      "connectionNote": "AI subcontractors wet lab subterfuge",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-29d0b4eab17ed557"
     },
     {
-      "id": "signal-5b810f25f87c517d77282741",
+      "id": "signal-26333c06e2b32b41c22fe60f",
       "rank": 8,
-      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "source": "Latent Space",
-      "category": "Thinking",
-      "connectionNote": "Post-quantum crypto highest alert",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-5b810f25f87c517d"
+      "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+      "source": "Import AI",
+      "category": "Growth",
+      "connectionNote": "Tests Sean's open-ended curiosity with high-variance material about self-sustaining space economies and AI-driven science, but with a weak handhold for immediate project application.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-26333c06e2b32b41"
     },
     {
-      "id": "signal-749dcadd3968870013214360",
+      "id": "signal-446c050edce5a0ad95bdd0b2",
       "rank": 9,
-      "title": "A More Predictable Release Cycle for MCP",
-      "source": "Model Context Protocol Blog",
+      "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
+      "source": "Import AI",
       "category": "Thinking",
-      "connectionNote": "MCP predictable release cycle plans",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-749dcadd39688700"
+      "connectionNote": "LLMs being structurally bad at low-latency tasks is a boundary condition for Sean's human-director/agent-executor model, because it means an operator-style real-time control loop is still off the table for AI agents.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-446c050edce5a0ad"
     },
     {
-      "id": "signal-9e3432c5df343ffb70dd5dec",
+      "id": "signal-17356ec058233512fe1e3657",
       "rank": 10,
-      "title": "Exploring File Uploads and Downloads in MCP",
-      "source": "Model Context Protocol Blog",
-      "category": "Work",
-      "connectionNote": "MCP file transfer is a concrete infrastructure puzzle for Sean's multi-agent bus and skill marketplace, touching his vendor-independence and local-first principles.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-9e3432c5df343ffb"
+      "title": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
+      "source": "Import AI",
+      "category": "Thinking",
+      "connectionNote": "Math-for-alignment plus RSI (Mirendil) matches Sean's explicit desire for a theoretical base supporting agent evolution (#306, #313) and gives him a formal lens for the systematic thinking he believes he should practice (#42).",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-17356ec058233512"
     },
     {
-      "id": "signal-e477ec8158ad1257e94acfd6",
+      "id": "signal-c8ac2571bc82c99624258fb6",
       "rank": 11,
-      "title": "The New MCP Roadmap",
-      "source": "Model Context Protocol Blog",
-      "category": "Thinking",
-      "connectionNote": "The new MCP roadmap defines the protocol direction that will constrain or enable Sean's multi-agent and tool-integration choices in the coming months.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-e477ec8158ad1257"
+      "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
+      "source": "Import AI",
+      "category": "Growth",
+      "connectionNote": "Connects directly to Sean's recurring RSI concern and his broader meta-question about whether AI is actually helping him think or merely generating more surface-level work.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-c8ac2571bc82c996"
+    },
+    {
+      "id": "signal-a87d0ba321b1667330d83062",
+      "rank": 12,
+      "title": "Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy",
+      "source": "Import AI",
+      "category": "Growth",
+      "connectionNote": "Tests Sean's multi-agent swarm intuitions against an empirical take on when swarm scaling helps and when it just adds coordination overhead.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-a87d0ba321b16673"
     },
     {
       "id": "signal-79368283654df751f5bc4fa0",
-      "rank": 12,
+      "rank": 13,
       "title": "The 2026-07-28 Specification",
       "source": "Model Context Protocol Blog",
-      "category": "Thinking",
-      "connectionNote": "MCP 2026-07-28 spec adoption stats",
+      "category": "Work",
+      "connectionNote": "2026-07-28 MCP spec stats",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-79368283654df751"
     },
     {
       "id": "signal-4e108bb4c3a489b35ddc781e",
-      "rank": 13,
+      "rank": 14,
       "title": "Beta SDKs for the 2026-07-28 MCP Spec Release Candidate Are Here",
       "source": "Model Context Protocol Blog",
-      "category": "Work",
-      "connectionNote": "Beta SDKs give Sean a concrete path for upgrading Digital Me's MCP-based skills and agent harness to the new stateless spec before it becomes standard.",
+      "category": "Thinking",
+      "connectionNote": "The stateless MCP spec directly validates Sean's architectural commitment to a file-bus pattern, with implications for how Digital Me's skills and agents avoid session-state lock-in.",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-4e108bb4c3a489b3"
     },
     {
-      "id": "signal-3cebd79bf79035703e567bb0",
-      "rank": 14,
-      "title": "The 2026-07-28 MCP Specification Release Candidate",
-      "source": "Model Context Protocol Blog",
-      "category": "Thinking",
-      "connectionNote": "MCP's stateless core revision directly impacts Digital Me's architectural decisions, especially its skill registry, tool contracts, and vendor-independence principle.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3cebd79bf7903570"
-    },
-    {
-      "id": "signal-f94b37380bcea8d89c7d583b",
+      "id": "signal-62774df614640035c81f7072",
       "rank": 15,
-      "title": "派早报：特斯拉 FSD 在中国落地",
-      "source": "少数派",
-      "category": "Urgent",
-      "connectionNote": "特斯拉FSD中国落地",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-f94b37380bcea8d8"
-    },
-    {
-      "id": "signal-f677ae04f22dfdd6a01f2986",
-      "rank": 16,
-      "title": "HashiCorp 遭大规模供应链攻击，官方签名凭证疑似失窃！恶意软件恐获有效签名",
-      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
-      "category": "World",
-      "connectionNote": "供应链攻击与签名凭证",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-f677ae04f22dfdd6"
-    },
-    {
-      "id": "signal-7c3584bc0a278a21c13cbb2c",
-      "rank": 17,
-      "title": "BBC、Zoom、宜家同时受波及？访客只打开网页，浏览器就可能加载恶意代码",
-      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
-      "category": "World",
-      "connectionNote": "浏览器恶意代码攻击",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-7c3584bc0a278a21"
-    },
-    {
-      "id": "signal-47bf28a3adcf823c08b5cab2",
-      "rank": 18,
-      "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
-      "source": "The Decoder：AI News（RSS）",
-      "category": "World",
-      "connectionNote": "The Clay Mathematics Institute's refusal to award the money until human mathematicians understand the proof is a rare institutional example of Sean's principle that information and proof have value only inside a use context.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-47bf28a3adcf823c"
-    },
-    {
-      "id": "signal-4d671454fb82589c91cec2ba",
-      "rank": 19,
-      "title": "Nvidia, OpenAI, Microsoft and Notion form a group for AI agent data - The Next Web",
-      "source": "thenextweb.com",
+      "title": "Harness Engineering for Self-Improvement",
+      "source": "Lil'Log",
       "category": "Work",
-      "connectionNote": "A major data-interoperability consortium between Nvidia, OpenAI, Microsoft, and Notion could reshape the very data layer that Digital Me depends on for memory portability.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-4d671454fb82589c"
+      "connectionNote": "This is the direct literature foundation for the self-improving harness Sean has been grasping at through deerflow/gstack analyses (#81, #82) and autonomous-loop notes (#113, #196), giving him the missing theoretical grounding he has said matters (#13, #306).",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-62774df614640035"
+    },
+    {
+      "id": "signal-5a1ccc0524590fed10871ccc",
+      "rank": 16,
+      "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+      "source": "少数派",
+      "category": "World",
+      "connectionNote": "国际新闻早报",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-5a1ccc0524590fed"
+    },
+    {
+      "id": "signal-229448f58084c3dbf2ccc031",
+      "rank": 17,
+      "title": "Nano Banana 3 上线 fal 平台",
+      "source": "X：fal (@fal)",
+      "category": "World",
+      "connectionNote": "Nano Banana 3 launch",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-229448f58084c3db"
+    },
+    {
+      "id": "signal-6bb63915617539c56fc820ff",
+      "rank": 18,
+      "title": "Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验",
+      "source": "X：Gemini (@GeminiApp)",
+      "category": "World",
+      "connectionNote": "Nano Banana 3 in Gemini",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-6bb63915617539c5"
+    },
+    {
+      "id": "signal-279a96e310c5927ac070c6e7",
+      "rank": 19,
+      "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+      "source": "Anthropic：Claude.dev 开发者博客（RSS）",
+      "category": "Work",
+      "connectionNote": "Anthropic's quantified harness anti-patterns provide empirical cost data for the exact review/ritual overhead Sean has been diagnosing in his own workflow (#334, #327) and his Claude Code auto mode designs (#232, #237).",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-279a96e310c5927a"
+    },
+    {
+      "id": "signal-f1f5f5bc0f55ccda0d2d2935",
+      "rank": 20,
+      "title": "Gemini API 发布 gemini-nano-banana-3 正式版并宣布 Lyria RealTime 下线",
+      "source": "Gemini API：更新日志（网页）",
+      "category": "Work",
+      "connectionNote": "Gemini Nano Banana 3 multimodal",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-f1f5f5bc0f55ccda"
+    },
+    {
+      "id": "signal-1d155feb46b7fe3d84efb403",
+      "rank": 21,
+      "title": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful",
+      "source": "news.bloomberglaw.com",
+      "category": "World",
+      "connectionNote": "Nvidia OpenAI Microsoft agent alliance",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-1d155feb46b7fe3d"
+    },
+    {
+      "id": "signal-e5aceb6e27477e1387a52e75",
+      "rank": 22,
+      "title": "AI giants try to solve problem of too many agent standards by creating yet another standards group",
+      "source": "theregister.com",
+      "category": "Work",
+      "connectionNote": "agent standards proliferation",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-e5aceb6e27477e13"
+    },
+    {
+      "id": "signal-4519630d0185766dad12e183",
+      "rank": 23,
+      "title": "OpenAI, Nvidia, Microsoft, Notion back initiative to connect AI agents across platforms",
+      "source": "aa.com.tr",
+      "category": "World",
+      "connectionNote": "The cross-platform Interoperable Context framework hits Sean's vendor-independence and tool-independence principles directly—portability of skills, plugins, and instructions is a market-level endorsement of his local-first method-contract stance.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-4519630d0185766d"
+    },
+    {
+      "id": "signal-be3653f033d80915389110bb",
+      "rank": 24,
+      "title": "OpenAI, Microsoft, Nvidia push standards to let enterprises ... - CIO",
+      "source": "cio.com",
+      "category": "Work",
+      "connectionNote": "enterprise agent portability standards",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-be3653f033d80915"
     }
   ]
 }
