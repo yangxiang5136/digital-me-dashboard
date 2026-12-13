@@ -1,161 +1,188 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T12:09:00.248377Z",
+  "generatedAt": "2026-12-13T12:07:44.641524Z",
   "sourcePage": "https://digital-me-dashboard.vercel.app/news.html",
-  "selectedCount": 17,
+  "selectedCount": 20,
   "items": [
     {
-      "id": "signal-81012fda9b024fcff6ebcb6c",
+      "id": "signal-62774df614640035c81f7072",
       "rank": 1,
-      "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
-      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
-      "category": "Growth",
-      "connectionNote": "LLM search cost cuts",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-81012fda9b024fcf"
+      "title": "Harness Engineering for Self-Improvement",
+      "source": "Lil'Log",
+      "category": "Thinking",
+      "connectionNote": "The official framework for RSI validates Sean's own focus on recursive self-improvement and provides potential design blueprints for Digital Me's evolution loop.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-62774df614640035"
     },
     {
-      "id": "signal-c438a8c769922704a8ef7f70",
+      "id": "signal-355b379ca35f152728eba6e4",
       "rank": 2,
-      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
-      "source": "OpenAI 官网动态",
-      "category": "Work",
-      "connectionNote": "Astra Benchmark cost leader",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-c438a8c769922704"
-    },
-    {
-      "id": "signal-d72e90636a63a835090d06c3",
-      "rank": 3,
-      "title": "OpenAI 开始向多档用户推送 GPT-6.3 Astra",
-      "source": "X：OpenAI (@OpenAI)",
-      "category": "Urgent",
-      "connectionNote": "Astra 全面推送",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-d72e90636a63a835"
-    },
-    {
-      "id": "signal-77ab51a4810fbd32e12c31d3",
-      "rank": 4,
-      "title": "OpenAI 发布 GPT-6.3 Astra，称 Terminal-Bench 4.1 上以更低单任务成本领先",
-      "source": "X：OpenAI Developers (@OpenAIDevs)",
-      "category": "Work",
-      "connectionNote": "Astra-6.3 CLI benchmark cost",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-77ab51a4810fbd32"
-    },
-    {
-      "id": "signal-68ae017a7a9c3d5f509ea6de",
-      "rank": 5,
-      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线",
-      "source": "X：OpenAI Developers (@OpenAIDevs)",
-      "category": "Work",
-      "connectionNote": "GPT-6.3 flagship coding design",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-68ae017a7a9c3d5f"
-    },
-    {
-      "id": "signal-16c3ad87ecda14c11c77a4ac",
-      "rank": 6,
-      "title": "GPT-6.3 Astra",
-      "source": "Simon Willison's Weblog",
+      "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+      "source": "TechCrunch：AI（RSS）",
       "category": "World",
-      "connectionNote": "GPT-6.3 Astra benchmarks",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-16c3ad87ecda14c1"
+      "connectionNote": "OpenAI revenue targets missed",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-355b379ca35f1527"
     },
     {
       "id": "signal-4fce6f1f407f3719e7009d18",
-      "rank": 7,
+      "rank": 3,
       "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
       "source": "Latent Space",
-      "category": "Thinking",
-      "connectionNote": "A major model-launch update matters to Sean because his architecture repeatedly bets on model-choice flexibility and he tracks capability curves to decide where to invest.",
+      "category": "World",
+      "connectionNote": "AINews' critical take on GPT-6.3 Astra's reception matters for Sean because it frames OpenAI as reacting to market pressure from Neon, which bears on his #116 hypothesis that smaller companies can beat large model leaders through better agent architectures.",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-4fce6f1f407f3719"
     },
     {
-      "id": "signal-05129b636eb8ca8971d14670",
-      "rank": 8,
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "source": "Simon Willison's Weblog",
-      "category": "Urgent",
-      "connectionNote": "orjson critical vulnerabilities unpatched",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-05129b636eb8ca89"
-    },
-    {
-      "id": "signal-a39d03598f663cc3f3e0f7b2",
-      "rank": 9,
-      "title": "OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式",
-      "source": "公众号：数字生命卡兹克",
-      "category": "Thinking",
-      "connectionNote": "Astra 音视频持续模式",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-a39d03598f663cc3"
-    },
-    {
-      "id": "signal-7e521680f0fb4886158a17bc",
-      "rank": 10,
-      "title": "OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用",
-      "source": "X：OpenClaw (@openclaw)",
-      "category": "Work",
-      "connectionNote": "Astra 多端可用",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-7e521680f0fb4886"
-    },
-    {
-      "id": "signal-de380ebef451115947ce9b5e",
-      "rank": 11,
-      "title": "OpenAI 发布 GPT-6.3 Astra，可直接感知动态画面与声音",
-      "source": "X：OpenAI (@OpenAI)",
-      "category": "Thinking",
-      "connectionNote": "Astra 原生音视频感知",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-de380ebef4511159"
-    },
-    {
-      "id": "signal-0a5e6ba902e3db5c2c88f507",
-      "rank": 12,
-      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-      "source": "Latent Space",
+      "id": "signal-115b9361231231664d565f48",
+      "rank": 4,
+      "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
+      "source": "The Decoder：AI News（RSS）",
       "category": "World",
-      "connectionNote": "TRACE Act open weights",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-0a5e6ba902e3db5c"
-    },
-    {
-      "id": "signal-60a33742356e37a364431580",
-      "rank": 13,
-      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-      "source": "Latent Space",
-      "category": "World",
-      "connectionNote": "Muse's retention metrics offer concrete social proof for the 'make things people actually use' growth direction, validating that personal agents can achieve real adoption.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-60a33742356e37a3"
-    },
-    {
-      "id": "signal-096a3c69ab32211e2c41b12f",
-      "rank": 14,
-      "title": "OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务",
-      "source": "X：OpenAI Developers (@OpenAIDevs)",
-      "category": "Work",
-      "connectionNote": "Codex's persistent mode maps directly to Sean's goal of giving agents more agency and moving himself from operator to director (#46, #160), arguing for a shift to truly continual execution.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-096a3c69ab32211e"
-    },
-    {
-      "id": "signal-6de5a69e7898fbc8af125426",
-      "rank": 15,
-      "title": "刚刚，OpenAI被曝解散了数学团队",
-      "source": "量子位",
-      "category": "World",
-      "connectionNote": "OpenAI dissolving its math team is social currency for Sean's network, but it also updates his operating assumption about which kinds of capability work labs now prioritize.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-6de5a69e7898fbc8"
-    },
-    {
-      "id": "signal-235ff72053c7ceb611f1c31d",
-      "rank": 16,
-      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "source": "量子位",
-      "category": "Work",
-      "connectionNote": "Claude Duet's native agent orchestration and 15K-plugin integration directly tests Sean's belief (#156) that system architecture and agent orchestration can beat model scale.",
-      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-235ff72053c7ceb6"
+      "connectionNote": "OpenAI Q3 goals shortfall",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-115b936123123166"
     },
     {
       "id": "signal-3176bbc079cdb269765542ae",
-      "rank": 17,
+      "rank": 5,
       "title": "[AINews] Nano Banana 3: Editability is All You Need",
       "source": "Latent Space",
       "category": "Growth",
-      "connectionNote": "Editable imagegen layers",
+      "connectionNote": "Nano Banana 3 editable image layers",
       "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3176bbc079cdb269"
+    },
+    {
+      "id": "signal-60a33742356e37a364431580",
+      "rank": 6,
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "source": "Latent Space",
+      "category": "World",
+      "connectionNote": "Sean cares about adoption, D14 retention, and building for real users rather than prototypes (#225, #31, #292), so concrete numbers on personal agents with strong retention are a direct pressure test for his 'make things people actually use' direction.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-60a33742356e37a3"
+    },
+    {
+      "id": "signal-16c3ad87ecda14c11c77a4ac",
+      "rank": 7,
+      "title": "GPT-6.3 Astra",
+      "source": "Simon Willison's Weblog",
+      "category": "Thinking",
+      "connectionNote": "GPT-6.3 benchmarks",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-16c3ad87ecda14c1"
+    },
+    {
+      "id": "signal-1522b5f9f3f67c163f9fdf82",
+      "rank": 8,
+      "title": "派早报：小米推出多款新品等",
+      "source": "少数派",
+      "category": "Urgent",
+      "connectionNote": "小米新品等早报",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-1522b5f9f3f67c16"
+    },
+    {
+      "id": "signal-1775b81fea865e12ebe1bc54",
+      "rank": 9,
+      "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
+      "source": "MarkTechPost（RSS）",
+      "category": "Work",
+      "connectionNote": "GPT-6.3 Astra's price-constant capability jump matters for Sean's cost-calculation across multi-AI delegation (#326-#337) and his ongoing 'buy vs build' architecture decisions.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-1775b81fea865e12"
+    },
+    {
+      "id": "signal-7e7831b108e9e499c9040c05",
+      "rank": 10,
+      "title": "404铁 | 开发学习创作者 on Instagram: \"本周开发者值得了解的3条IT新闻 12月10日 · 5分钟摘要 1️⃣ 谷歌发布Nano Banana 3，可将图像分为背景·物体·文字层分别编辑……\"",
+      "source": "instagram.com",
+      "category": "Urgent",
+      "connectionNote": "Weekly IT news for developers",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-7e7831b108e9e499"
+    },
+    {
+      "id": "signal-0413b7c33bb7245a72b5a58e",
+      "rank": 11,
+      "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
+      "source": "X：Arena (@arena)",
+      "category": "Thinking",
+      "connectionNote": "Agent Arena ranking shift",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-0413b7c33bb7245a"
+    },
+    {
+      "id": "signal-a8eedc464a2444316ef12805",
+      "rank": 12,
+      "title": "Anthropic 因内部 Model 7 触发预警阈值将自动化 AI 研究风险上调至 uncertain",
+      "source": "The Decoder：AI News（RSS）",
+      "category": "Thinking",
+      "connectionNote": "Anthropic raises automation AI risk rating",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-a8eedc464a244431"
+    },
+    {
+      "id": "signal-481f91b55baa41b6b8a1c1cb",
+      "rank": 13,
+      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+      "source": "少数派",
+      "category": "Thinking",
+      "connectionNote": "OpenAI邮箱与Meta新模型",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-481f91b55baa41b6"
+    },
+    {
+      "id": "signal-9a6a26563eb578eb976f87d7",
+      "rank": 14,
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "source": "Hacker News: Newest",
+      "category": "Thinking",
+      "connectionNote": "AI advancing mathematics at a proof level could reshape Sean's understanding of intelligence and what AI can contribute to his daily strategic thinking.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-9a6a26563eb578eb"
+    },
+    {
+      "id": "signal-05129b636eb8ca8971d14670",
+      "rank": 15,
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "source": "Simon Willison's Weblog",
+      "category": "Urgent",
+      "connectionNote": "orjson critical vulnerabilities",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-05129b636eb8ca89"
+    },
+    {
+      "id": "signal-7e337daa873cce6eaf40fd71",
+      "rank": 16,
+      "title": "2026 全球主流 AI 大模型实测盘点",
+      "source": "少数派",
+      "category": "World",
+      "connectionNote": "2026主流AI大模型盘点",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-7e337daa873cce6e"
+    },
+    {
+      "id": "signal-18d4f1e45fcffabe513e7ffc",
+      "rank": 17,
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "source": "Hacker News: Newest",
+      "category": "World",
+      "connectionNote": "HDD supply shortage",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-18d4f1e45fcffabe"
+    },
+    {
+      "id": "signal-0a5e6ba902e3db5c2c88f507",
+      "rank": 18,
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "source": "Latent Space",
+      "category": "World",
+      "connectionNote": "TRACE Act open weights tracking",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-0a5e6ba902e3db5c"
+    },
+    {
+      "id": "signal-3cebd79bf79035703e567bb0",
+      "rank": 19,
+      "title": "The 2026-07-28 MCP Specification Release Candidate",
+      "source": "Model Context Protocol Blog",
+      "category": "Work",
+      "connectionNote": "The largest MCP revision directly impacts Sean's core Digital Me architecture, especially the shift to a stateless core, which can simplify his agent bus and cross-tool communication.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3cebd79bf7903570"
+    },
+    {
+      "id": "signal-4e108bb4c3a489b35ddc781e",
+      "rank": 20,
+      "title": "Beta SDKs for the 2026-07-28 MCP Spec Release Candidate Are Here",
+      "source": "Model Context Protocol Blog",
+      "category": "Work",
+      "connectionNote": "The beta SDKs and stateless architecture have direct implications for Sean's planned skills folder and agent communication, offering a path to scale without heavy handshake overhead.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-4e108bb4c3a489b3"
     }
   ]
 }
