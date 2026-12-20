@@ -1,7 +1,224 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T12:06:22.468546Z",
+  "generatedAt": "2026-12-20T12:07:21.502578Z",
   "sourcePage": "https://digital-me-dashboard.vercel.app/news.html",
-  "selectedCount": 0,
-  "items": []
+  "selectedCount": 24,
+  "items": [
+    {
+      "id": "signal-89c9cdcf3147695ed50c123c",
+      "rank": 1,
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "source": "Hacker News: Newest",
+      "category": "Growth",
+      "connectionNote": "90-year-old X-ray painting inventor",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-89c9cdcf3147695e"
+    },
+    {
+      "id": "signal-fd8f1a37f8cb7f8565a3deb0",
+      "rank": 2,
+      "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions - InfoQ",
+      "source": "infoq.com",
+      "category": "Growth",
+      "connectionNote": "AHP is a concrete implementation of the 'agent card' and cross-agent communication concept Sean has already envisioned for his system.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-fd8f1a37f8cb7f85"
+    },
+    {
+      "id": "signal-6ba4a3fd196456d04660b58c",
+      "rank": 3,
+      "title": "一文看懂ChatGPT、Codex、Work 的差别",
+      "source": "宝玉的分享",
+      "category": "Urgent",
+      "connectionNote": "ChatGPT vs Codex vs Work",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-6ba4a3fd196456d0"
+    },
+    {
+      "id": "signal-bb345f21f9011a68007f4c71",
+      "rank": 4,
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "source": "Latent Space",
+      "category": "Urgent",
+      "connectionNote": "GPT-6.3's Shredder Challenge success is a striking example of AI surpassing human problem-solving on a task designed to resist automation, relevant to Sean's interest in capabilities that force a rethink of AI's role.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-bb345f21f9011a68"
+    },
+    {
+      "id": "signal-d1c74da236ea0cfbbc5f11dc",
+      "rank": 5,
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "source": "Latent Space",
+      "category": "Urgent",
+      "connectionNote": "Live duplex AI models race",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-d1c74da236ea0cfb"
+    },
+    {
+      "id": "signal-cd1f7977ba57802a0741ca73",
+      "rank": 6,
+      "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
+      "category": "Work",
+      "connectionNote": "e2e代理测试工具",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-cd1f7977ba57802a"
+    },
+    {
+      "id": "signal-32f62146c3ec90541c5e8cd9",
+      "rank": 7,
+      "title": "InfoQ 2026 中国技术力量年度榜单正式揭晓，八大方向 120 项成果上榜",
+      "source": "InfoQ - 促进软件开发领域知识与创新的传播",
+      "category": "World",
+      "connectionNote": "InfoQ中国技术力量年度榜单",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-32f62146c3ec9054"
+    },
+    {
+      "id": "signal-e23877def43d1b52d55dab9d",
+      "rank": 8,
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "source": "Import AI",
+      "category": "Work",
+      "connectionNote": "Import AI's coverage of semi-autonomous AI research and a love letter for an AI touches on Sean's interest in agent autonomy and the emotional dimension of human-AI relationships.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-e23877def43d1b52"
+    },
+    {
+      "id": "signal-5077d85a9d1482d59bcc30c5",
+      "rank": 9,
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "source": "Hacker News: Newest",
+      "category": "Work",
+      "connectionNote": "Speaks directly to Sean's plan to benchmark DeepSeek for agent execution — the uncensored and cheap angle forces a cost/quality/safety decision that his current architecture notes leave undecided.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-5077d85a9d1482d5"
+    },
+    {
+      "id": "signal-3899fea33f1fcfd081d6f47a",
+      "rank": 10,
+      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "source": "Interconnects AI",
+      "category": "World",
+      "connectionNote": "The podcast's focus on agent trajectory formats and RSI predictions directly challenges Sean's current Digital Me architecture by introducing a standardized trajectory format (ATIF v2.0) that Sean hasn't considered.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-3899fea33f1fcfd0"
+    },
+    {
+      "id": "signal-f254ad63d4fe22150ba81ab3",
+      "rank": 11,
+      "title": "Don't pay Claude API rates",
+      "source": "Hacker News: Newest",
+      "category": "Urgent",
+      "connectionNote": "Avoid Claude API rate costs",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-f254ad63d4fe2215"
+    },
+    {
+      "id": "signal-de9155332a95d09d2fd80ae9",
+      "rank": 12,
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "source": "Hacker News: Newest",
+      "category": "Thinking",
+      "connectionNote": "TypeScript Content Mapper API impact",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-de9155332a95d09d"
+    },
+    {
+      "id": "signal-e072f071e11c034f4c67ae7e",
+      "rank": 13,
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "source": "Interconnects AI",
+      "category": "Thinking",
+      "connectionNote": "Directly tests Sean's stated principle that AI safety and open science should both progress, by showing a major vendor enacting knowledge control — forcing him to reconsider how his human-in-the-loop and openness principles interact with frontier AI governance.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-e072f071e11c034f"
+    },
+    {
+      "id": "signal-195a0800b8f822338694ce1e",
+      "rank": 14,
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "source": "Simon Willison's Weblog",
+      "category": "Work",
+      "connectionNote": "Datasette's open data import plugins offer a concrete pattern for Sean's skills/ folder, showing how small reusable tools can expand the News Agent's data-gathering capabilities.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-195a0800b8f82233"
+    },
+    {
+      "id": "signal-1fc1048aaa2be6d26b6e09c1",
+      "rank": 15,
+      "title": "Cancel Claude and Keep AI Research Open",
+      "source": "Hacker News: Newest",
+      "category": "World",
+      "connectionNote": "Campaign to keep AI research open",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-1fc1048aaa2be6d2"
+    },
+    {
+      "id": "signal-7580d0903242e8adc2eeb6c4",
+      "rank": 16,
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "source": "Interconnects AI",
+      "category": "Urgent",
+      "connectionNote": "The regulatory attack on open models updates Sean's core bet on open-source model access and local-first control for his agent stack.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-7580d0903242e8ad"
+    },
+    {
+      "id": "signal-a9bbbe71d8422e7faf5cddba",
+      "rank": 17,
+      "title": "Anthropic and Arm partner on a standard for AI to control devices",
+      "source": "qz.com",
+      "category": "World",
+      "connectionNote": "Anthropic Arm agent device standard",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-a9bbbe71d8422e7f"
+    },
+    {
+      "id": "signal-f1260c12f0d6fce80ba23fe3",
+      "rank": 18,
+      "title": "我用 GPT 6 Astra 做了一个 3D 版的《桃花源记》（文中含提示词）",
+      "source": "宝玉的分享",
+      "category": "World",
+      "connectionNote": "3D interactive text experience demo",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-f1260c12f0d6fce8"
+    },
+    {
+      "id": "signal-6d08666fb09d852d3b690f95",
+      "rank": 19,
+      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog\n            \n            \n            - Google Developers Blog",
+      "source": "developers.googleblog.com",
+      "category": "Thinking",
+      "connectionNote": "The shift to an 'agentic web' with trust mechanisms is exactly the kind of external infrastructure shift Sean needs to prepare for as he builds cross-agent interactions.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-6d08666fb09d852d"
+    },
+    {
+      "id": "signal-8091486f3a4c1b32abc9a4b0",
+      "rank": 20,
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "source": "Latent Space",
+      "category": "Urgent",
+      "connectionNote": "Gemini Titanium cybersecurity frontier",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-8091486f3a4c1b32"
+    },
+    {
+      "id": "signal-a4d0a4cc018584e6a1640159",
+      "rank": 21,
+      "title": "Open-source AI without Jensen",
+      "source": "Interconnects AI",
+      "category": "Urgent",
+      "connectionNote": "Challenges Sean's implicit assumption that the AI chip/provider landscape is stable enough to build vendor-independent systems like Digital Me on top of open models — a key constraint for his principle of avoid concentration and vendor independence.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-a4d0a4cc018584e6"
+    },
+    {
+      "id": "signal-c37a4b1ec66b6c19268a762c",
+      "rank": 22,
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "source": "量子位",
+      "category": "Work",
+      "connectionNote": "A 30% cost reduction in AI programming directly affects the economics of Sean's planned multi-model, multi-agent system and strengthens the case for agent-based workflows.",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-c37a4b1ec66b6c19"
+    },
+    {
+      "id": "signal-1920428f5e9ef0b6d71c16b8",
+      "rank": 23,
+      "title": "LINE Yahoo 公开内部 AI 代理实践案例。推进全公司 AI 化的越川滋代讲述如何让 AI 作为“自主工作的伙伴”扎根现场＜Ipros AI 2027 冬・1/27・免费听讲＞",
+      "source": "prtimes.com",
+      "category": "World",
+      "connectionNote": "LINE Yahoo AI agent case",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-1920428f5e9ef0b6"
+    },
+    {
+      "id": "signal-bdd8aaa7b9122fbe4e3dc714",
+      "rank": 24,
+      "title": "NotebookLM's Video Overview System Prompt: The Full Creation Workflow",
+      "source": "宝玉的分享",
+      "category": "Work",
+      "connectionNote": "NotebookLM video prompt workflow",
+      "pageUrl": "https://digital-me-dashboard.vercel.app/news.html#news-bdd8aaa7b9122fbe"
+    }
+  ]
 }
